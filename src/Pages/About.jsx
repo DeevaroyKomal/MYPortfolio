@@ -8,6 +8,7 @@ import csa from "../assets/CSA.jpg";
 import youngTurks from "../assets/YoungTurks.jpg";
 import oracle from "../assets/oracle.jpg";
 import contributor from "../assets/contributor.jpg";
+import udemy from "../assets/udemy.jpg";
 
 const About = () => {
   const { theme } = useTheme();
@@ -175,6 +176,28 @@ const About = () => {
                 />
               </div>
             </div>
+            <div className="flex flex-col lg:flex-row items-center gap-8">
+
+              <div className="flex-1">
+                <h3 className={`text-2xl font-bold mb-2 ${headingColor}`}>
+                  Master RAG: Retrieval-Augmented Generation Systems (Udemy)
+                </h3>
+
+                <p className={`${textPrimary}`}>
+                  Learned various RAG concepts, including the RAG Triad, advanced retrieval techniques, and coherent response generation. Gained practical experience by building RAG-based projects.
+                </p>
+              </div>
+
+
+              <div className="shrink-0">
+                <img
+                  src={udemy}
+                  alt="RAG Certificate"
+                  className="w-full max-w-xs md:max-w-sm rounded-xl shadow-lg border border-purple-200"
+                />
+              </div>
+            </div>
+            
           </div>
         </div>
 
